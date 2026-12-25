@@ -3,9 +3,9 @@
 **Date**: 2026-10-01  
 **Project**: MSSQL MCP Gateway & Live Real-Time Dashboard  
 **Workspace**: `/run/media/promethious/Personal/Projects/MCP System`  
-**Target Database**: Microsoft SQL Server 2025 (`hcp.developeradda.com:4431`)  
+**Target Database**: Microsoft SQL Server 2025 (`your-server-host:4431`)  
 **Target Catalog**: `TG_2024`  
-**User**: `sa`  
+**User**: `your-username`  
 **Safety Protocol**: **STRICT READ-ONLY LOCK ACTIVE (`readOnlyMode = true`)**  
 **Milestone Status**: **ALL 5 STAGES COMPLETE & VERIFIED (100%)**
 
@@ -14,7 +14,7 @@
 ## 1. What Was Completed in This Session
 
 1. **Initial Connectivity & Probe**:
-   - Discovered and validated remote connectivity to MSSQL 2025 at `hcp.developeradda.com:4431`.
+   - Discovered and validated remote connectivity to MSSQL 2025 at `your-server-host:4431`.
    - Verified 5 online databases: `master`, `tempdb`, `model`, `msdb`, `TG_2024`.
    - Introspected all **187 tables and views** in `TG_2024`.
 

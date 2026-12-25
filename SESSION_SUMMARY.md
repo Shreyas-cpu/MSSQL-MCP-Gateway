@@ -1,7 +1,7 @@
 # Session Summary: MSSQL MCP Gateway & Live Monitor
 
 **Status**: 100% Complete & Verified  
-**Target Server**: `hcp.developeradda.com:4431` (Database: `TG_2024`)  
+**Target Server**: `your-server-host:4431` (Database: `TG_2024`)  
 **Safety Protocol**: `readOnlyMode = true` (Active & Enforced)  
 **Detailed Handover**: See [`.planning/SESSION_HANDOVER.md`](.planning/SESSION_HANDOVER.md)
 

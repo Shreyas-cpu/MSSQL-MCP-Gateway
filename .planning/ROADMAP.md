@@ -4,7 +4,7 @@
 
 ### Phase 1: Database Connectivity & MssqlAdapter Implementation
 - [x] **Step 1.1**: Install dependencies (`mssql`, `@types/mssql`) in `MCP System`.
-- [x] **Step 1.2**: Create `src/adapters/mssql-adapter.ts` with connection pooling for `hcp.developeradda.com:4431`.
+- [x] **Step 1.2**: Create `src/adapters/mssql-adapter.ts` with connection pooling for `your-server-host:4431`.
 - [x] **Step 1.3**: Implement query, execute, listTables, describeTable methods with strict `readOnlyMode` safety guard.
 - [x] **Step 1.4**: Automated verification test suite (`tests/test-mssql-adapter.ts`) passing 9/9 tests against remote MSSQL.
 

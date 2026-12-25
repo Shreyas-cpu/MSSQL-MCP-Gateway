@@ -318,7 +318,7 @@ server.tool(
 async function main() {
   const transport = new StdioServerTransport();
   console.error('MSSQL Database Gateway v1.0.0');
-  console.error(`MSSQL Target: hcp.developeradda.com:4431 (TG_2024)`);
+  console.error(`MSSQL Target: ${process.env.MSSQL_HOST || 'not set'}:${process.env.MSSQL_PORT || '4431'} (TG_2024)`);
   console.error(`Safety Guard: readOnlyMode=${mssqlAdapter.isReadOnly()}`);
   console.error('5 MSSQL tools registered · stdio transport');
   console.error('Waiting for MCP client connection...');

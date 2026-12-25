@@ -1,6 +1,6 @@
 # MSSQL MCP Gateway & Real-Time Live Monitor
 
-Complete Model Context Protocol (MCP) gateway bridging **Microsoft SQL Server 2025** (`hcp.developeradda.com:4431`) with **Cursor AI**, accompanied by a real-time reactive web dashboard.
+Complete Model Context Protocol (MCP) gateway bridging **Microsoft SQL Server 2025** (`your-server-host:4431`) with **Cursor AI**, accompanied by a real-time reactive web dashboard.
 
 ---
 
@@ -78,11 +78,11 @@ startup_timeout_sec = 60.0
 
 [mcp_servers.mssql_gateway.env]
 MSSQL_DATABASE = "TG_2024"
-MSSQL_HOST = "hcp.developeradda.com"
-MSSQL_PASSWORD = "dev@1979"
+MSSQL_HOST = "your-server-host"
+MSSQL_PASSWORD = "your-password"
 MSSQL_PORT = "4431"
 MSSQL_READ_ONLY = "true"
-MSSQL_USER = "sa"
+MSSQL_USER = "your-username"
 ```
 
 ### 2. Verify Codex MCP Registration

@@ -6,7 +6,7 @@
 **Status**: Fully Operational & Verified
 
 ## Progress Overview
-- [x] Connection verified to remote MSSQL server (`hcp.developeradda.com:4431`)
+- [x] Connection verified to remote MSSQL server (`your-server-host:4431`)
 - [x] Identified target database: `TG_2024` (187 tables/views introspected)
 - [x] GSD planning initialized (`PROJECT.md`, `REQUIREMENTS.md`, `ROADMAP.md`, `config.json`)
 - [x] Stage 1: Database Connectivity & MssqlAdapter Implementation (9/9 QA tests passed)

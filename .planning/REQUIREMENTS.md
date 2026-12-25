@@ -4,7 +4,7 @@
 
 ### 1.1 MSSQL Connection & Driver
 - **FR-1**: Install `mssql` and `@types/mssql` packages in `MCP System`.
-- **FR-2**: Implement `MssqlAdapter` connecting to `hcp.developeradda.com:4431` with username `sa`, password `dev@1979`, and default database `TG_2024`.
+- **FR-2**: Implement `MssqlAdapter` connecting to `your-server-host:4431` with username `your-username`, password `your-password`, and default database `TG_2024`.
 - **FR-3**: Support connection pooling, automatic reconnection, and `trustServerCertificate: true` for TLS negotiation.
 - **FR-4**: Allow dynamic database selection or query across databases (`USE <database>` or database parameter).
 
@@ -13,7 +13,7 @@
 - **FR-6**: Tool `mssql_describe_table`: Returns columns, data types, nullability, primary keys, and foreign key relationships.
 - **FR-7**: Tool `mssql_read_query`: Runs read-only queries (`SELECT`, `SHOW`, `EXEC` read sprocs) with row limit caps.
 - **FR-8**: Tool `mssql_execute_statement`: Runs DML/DDL queries (`INSERT`, `UPDATE`, `DELETE`, `CREATE`, `ALTER`) and returns affected row counts.
-- **FR-9**: Tool `mssql_show_databases`: Lists all databases available to the `sa` login.
+- **FR-9**: Tool `mssql_show_databases`: Lists all databases available to the `your-username` login.
 
 ### 1.3 Audit Logging & Real-Time Event Dispatch
 - **FR-10**: Every MCP tool execution must be recorded by `AuditLogger` with timestamp, client ID (`cursor-agent`), SQL statement, execution time, and outcome (`success` or `error`).

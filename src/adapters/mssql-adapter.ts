@@ -43,10 +43,10 @@ export class MssqlAdapter {
     this.readOnlyMode = customConfig?.readOnlyMode ?? (process.env.MSSQL_READ_ONLY !== 'false');
 
     this.config = {
-      server: customConfig?.server || process.env.MSSQL_HOST || 'hcp.developeradda.com',
+      server: customConfig?.server || process.env.MSSQL_HOST || '',
       port: customConfig?.port ?? (process.env.MSSQL_PORT ? parseInt(process.env.MSSQL_PORT, 10) : 4431),
-      user: customConfig?.user || process.env.MSSQL_USER || 'sa',
-      password: customConfig?.password || process.env.MSSQL_PASSWORD || 'dev@1979',
+      user: customConfig?.user || process.env.MSSQL_USER || '',
+      password: customConfig?.password || process.env.MSSQL_PASSWORD || '',
       database: this.defaultDatabase,
       options: {
         encrypt: customConfig?.options?.encrypt ?? true,
@@ -108,6 +108,9 @@ export class MssqlAdapter {
    * Auto-reconnects on failure or when previous connection was closed.
    */
   public async connect(): Promise<sql.ConnectionPool> {
+    if (!this.config.server || !this.config.user || !this.config.password) {
+      throw new Error('Set MSSQL_HOST, MSSQL_USER and MSSQL_PASSWORD before connecting (see .env.example).');
+    }
     if (this.pool && this.pool.connected) {
       return this.pool;
     }

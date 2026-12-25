@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 
-This project delivers an enterprise-grade Model Context Protocol (MCP) gateway that connects AI coding assistants (specifically **Cursor AI**) directly to a remote **Microsoft SQL Server 2025 instance** (`hcp.developeradda.com:4431`, database `TG_2024`). 
+This project delivers an enterprise-grade Model Context Protocol (MCP) gateway that connects AI coding assistants (specifically **Cursor AI**) directly to a remote **Microsoft SQL Server 2025 instance** (`your-server-host:4431`, database `TG_2024`). 
 
 The system enables AI models to autonomously inspect database schemas, discover tables, analyze column relationships, and execute read-only queries with millisecond latency. Simultaneously, all operations pass through a **dual-channel observability pipeline**:
 1. **Immutable Audit Storage**: Appends structured JSON-Lines records to disk.
@@ -51,7 +51,7 @@ flowchart TD
     end
 
     subgraph RemoteDB["4. Remote Database Engine"]
-        SQLServer[("Microsoft SQL Server 2025\nStandard Developer Edition (x64)\nhcp.developeradda.com:4431\nTarget Catalog: TG_2024 (187 Tables)")]
+        SQLServer[("Microsoft SQL Server 2025\nStandard Developer Edition (x64)\nyour-server-host:4431\nTarget Catalog: TG_2024 (187 Tables)")]
     end
 
     subgraph Observability["5. Observability & Telemetry"]
@@ -118,7 +118,7 @@ sequenceDiagram
 The project was executed through a 5-stage roadmap managed via the GSD (Git. Ship. Done.) framework:
 
 ### Stage 1: Database Connectivity & MssqlAdapter Implementation
-- **Goal**: Establish a resilient connection pool to `hcp.developeradda.com:4431` with TLS certificate bypass and auto-reconnect.
+- **Goal**: Establish a resilient connection pool to `your-server-host:4431` with TLS certificate bypass and auto-reconnect.
 - **Deliverables**:
   - Installed `mssql` (`^12.7.2`) and `@types/mssql`.
   - Created [`src/adapters/mssql-adapter.ts`](src/adapters/mssql-adapter.ts) with singleton pool management, automatic connection recovery, parameter binding, and transaction handling.

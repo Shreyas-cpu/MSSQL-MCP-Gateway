@@ -77,7 +77,7 @@ app.get('/api/mssql/status', async (_req, res) => {
       connected: isConn,
       readOnly: mssqlAdapter.isReadOnly(),
       database: 'TG_2024',
-      server: 'hcp.developeradda.com:4431',
+      server: `${process.env.MSSQL_HOST || 'not set'}:${process.env.MSSQL_PORT || '4431'}`,
       timestamp: new Date().toISOString(),
     });
   } catch (err: any) {
@@ -213,7 +213,7 @@ app.listen(PORT, () => {
   console.log(`\n  MSSQL MCP Gateway & Live Dashboard Server`);
   console.log(`  ──────────────────────────────────────────`);
   console.log(`  Local URL:  http://localhost:${PORT}`);
-  console.log(`  Database:   TG_2024 @ hcp.developeradda.com:4431`);
+  console.log(`  Database:   TG_2024 @ ${process.env.MSSQL_HOST || 'not set'}:${process.env.MSSQL_PORT || '4431'}`);
   console.log(`  Safety:     READ-ONLY LOCK ACTIVE`);
   console.log(`  Live Stream: http://localhost:${PORT}/api/live-stream (SSE ready)\n`);
 });

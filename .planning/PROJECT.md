@@ -1,7 +1,7 @@
 # Project: MSSQL MCP Gateway & Live Change Dashboard
 
 ## Overview
-Connect the remote Microsoft SQL Server (`hcp.developeradda.com:4431`, user `sa`, database `TG_2024`) to the `MCP System` repository, enabling Cursor (via Model Context Protocol) to seamlessly inspect, query, and manipulate database tables. Concurrently, provide a real-time live dashboard (`localhost:3000`) where developers can visually observe every query, modification, execution latency, and affected row count executed by Cursor.
+Connect the remote Microsoft SQL Server (`your-server-host:4431`, user `your-username`, database `TG_2024`) to the `MCP System` repository, enabling Cursor (via Model Context Protocol) to seamlessly inspect, query, and manipulate database tables. Concurrently, provide a real-time live dashboard (`localhost:3000`) where developers can visually observe every query, modification, execution latency, and affected row count executed by Cursor.
 
 ## Architecture & Technology Stack
 - **Database Engine**: Microsoft SQL Server 2025 (Standard Developer Edition, Port 4431)

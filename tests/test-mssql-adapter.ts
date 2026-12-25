@@ -30,7 +30,7 @@ async function runTest(name: string, fn: () => Promise<void | any>): Promise<voi
 async function main() {
   console.log('='.repeat(70));
   console.log('  MSSQL MCP GATEWAY - AUTOMATED VERIFICATION SUITE');
-  console.log('  Target: hcp.developeradda.com:4431 | Database: TG_2024');
+  console.log(`  Target: ${process.env.MSSQL_HOST || 'not set'}:${process.env.MSSQL_PORT || '4431'} | Database: TG_2024`);
   console.log('  Safety Protocol: STRICT READ-ONLY MODE ACTIVE');
   console.log('='.repeat(70));
 
